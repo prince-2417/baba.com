@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="श्री डेरा धाम हनुमान मंदिर — आस्था, विश्वास और बालाजी महाराज की असीम कृपा का पावन धाम।">
+  <title>परिचय | श्री डेरा धाम हनुमान मंदिर</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="page-styles.css">
+  <style>
+    .about-section { max-width: 1080px; margin: auto; padding: 70px 24px; }
+    .about-section h2 { font: clamp(28px,4vw,42px)/1.2 var(--hindi); color: var(--maroon); margin-bottom: 16px; }
+    .about-section h3 { font: clamp(20px,3vw,27px)/1.3 var(--hindi); color: var(--orange); margin: 40px 0 12px; }
+    .about-section p { line-height: 1.85; color: #4a3728; margin-bottom: 14px; font-size: 1.05rem; }
+    .about-section ul { padding-left: 22px; color: #4a3728; line-height: 2; font-size: 1.02rem; }
+    .about-section ul li { margin-bottom: 6px; }
+    .divider { text-align: center; color: var(--gold); font-size: 1.4rem; margin: 40px 0; letter-spacing: 6px; }
+    .mahant-card { display: flex; gap: 32px; align-items: flex-start; background: #fff8ee; border-left: 4px solid var(--saffron); padding: 28px 32px; margin: 30px 0; border-radius: 4px; }
+    .mahant-card .mahant-icon { font-size: 3.5rem; flex-shrink: 0; }
+    .mahant-card p { margin: 0 0 10px; }
+    .darbar-box { background: linear-gradient(135deg,#4c110b,#862817); color: #fff; padding: 40px 36px; border-radius: 6px; margin: 40px 0; text-align: center; }
+    .darbar-box h3 { color: #ffd788; font: clamp(22px,3.5vw,32px)/1.2 var(--hindi); margin-bottom: 14px; }
+    .darbar-box p { color: #ffe8c0; line-height: 1.8; margin: 0; }
+    .objectives-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(280px,1fr)); gap: 18px; margin-top: 24px; }
+    .obj-card { background: #fff; border-top: 3px solid var(--gold); padding: 22px 24px; box-shadow: 0 6px 20px #58280b0d; }
+    .obj-card p { margin: 0; color: #5a4030; font-size: 0.97rem; line-height: 1.7; }
+    .programs-list { display: grid; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); gap: 14px; margin-top: 20px; }
+    .prog-item { background: #fdf3e3; border-left: 3px solid var(--saffron); padding: 14px 18px; color: #5a3a1a; font-size: 0.98rem; }
+    .map-section { margin: 50px 0 0; }
+    .map-section h3 { font: clamp(20px,3vw,27px)/1.3 var(--hindi); color: var(--maroon); margin-bottom: 16px; }
+    .map-embed { width: 100%; height: 380px; border: 0; border-radius: 6px; box-shadow: 0 8px 28px #58280b18; }
+    .map-link-btn { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; background: var(--maroon); color: #fff; padding: 12px 24px; border-radius: 4px; text-decoration: none; font-weight: 600; font-size: 0.95rem; transition: background .2s; }
+    .map-link-btn:hover { background: #6e1a10; }
+    .sankalpam { background: #fdf3e3; border: 1px solid #e8c97a; padding: 36px 32px; border-radius: 6px; margin: 40px 0; text-align: center; }
+    .sankalpam p { color: #5a3a1a; line-height: 1.9; font-size: 1.05rem; margin-bottom: 12px; }
+    .jai-text { text-align: center; color: var(--maroon); font: clamp(18px,2.5vw,24px)/2 var(--hindi); margin: 40px 0 0; }
+    .initiatives-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(240px,1fr)); gap: 16px; margin-top: 20px; }
+    .init-card { background: #fff; border-top: 3px solid var(--orange); padding: 20px 22px; box-shadow: 0 4px 16px #58280b0d; }
+    .init-card h4 { color: var(--maroon); font-size: 1rem; margin: 0 0 8px; }
+    .init-card p { margin: 0; color: #5a4030; font-size: 0.93rem; line-height: 1.65; }
+    @media(max-width:640px){ .mahant-card { flex-direction: column; gap: 16px; } .darbar-box { padding: 28px 20px; } }
+  </style>
+</head>
+<body>
+  <div class="topline"><span>॥ ॐ श्री हनुमते नमः ॥</span><span class="topline-right">श्रद्धा • सेवा • संस्कार</span></div>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">ॐ</span><span><b>DERA DHAM</b><em>श्री बालाजी धाम</em></span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><i></i><i></i><i></i></button>
+    <nav aria-label="Main navigation">
+      <a href="index.html">मुख्य पृष्ठ</a>
+      <a class="active" href="about.html">परिचय</a>
+      <a href="darshan.html">दर्शन</a>
+      <a href="events.html">कार्यक्रम</a>
+      <a href="seva.html">सेवा</a>
+      <a href="gallery.html">गैलरी</a>
+      <a href="contact.html">संपर्क</a>
+      <a class="nav-cta" href="donation.html">दान करें <span>→</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div>
+        <p>॥ जय श्री राम ॥ ॥ जय बजरंगबली ॥</p>
+        <h1>श्री डेरा धाम हनुमान मंदिर</h1>
+      </div>
+    </section>
+
+    <div class="about-section">
+
+      <!-- परिचय -->
+      <p class="eyebrow">हमारा परिचय</p>
+      <h2>आस्था, भक्ति, सेवा और सनातन संस्कृति का पावन धाम</h2>
+      <p>भारत की पावन धार्मिक एवं सनातन परंपराओं में <strong>श्री डेरा धाम हनुमान मंदिर</strong> का अपना विशेष आध्यात्मिक महत्व एवं स्थान है। यह पावन धाम भगवान श्री हनुमान जी की भक्ति, श्रद्धा, विश्वास और सेवा भावना को समर्पित है।</p>
+      <p>श्री डेरा धाम हनुमान मंदिर की धार्मिक मान्यता एवं परंपरा <strong>कलियुग काल</strong> से चली आ रही है। इस पावन धाम में प्राचीन समय से श्रद्धालुओं की अटूट आस्था बनी हुई है। यह मंदिर केवल पूजा-अर्चना का स्थान नहीं, बल्कि सनातन धर्म, धार्मिक संस्कारों, आध्यात्मिक जागृति और मानव सेवा की भावना को आगे बढ़ाने का एक पावन केंद्र है।</p>
+
+      <div class="divider">✦ ॐ ✦</div>
+
+      <!-- महंत जी -->
+      <h2>महंत श्री अनिल दास महाराज जी</h2>
+      <div class="mahant-card">
+        <div class="mahant-icon">🙏</div>
+        <div>
+          <p>श्री डेरा धाम हनुमान मंदिर के महंत <strong>श्री अनिल दास महाराज जी</strong> हैं। मान्यता के अनुसार, महाराज जी को मात्र <strong>पाँच वर्ष की बाल अवस्था</strong> में भगवान श्री हनुमान जी के बाल मानव स्वरूप में दिव्य दर्शन प्राप्त हुए।</p>
+          <p>बालाजी महाराज की कृपा से उन्होंने श्री डेरा धाम हनुमान मंदिर की गद्दी एवं सेवा की जिम्मेदारी संभाली। तभी से पूजा-अर्चना और भक्तों की सेवा की परंपरा निरंतर चल रही है।</p>
+          <p>महाराज जी पाँच वर्ष की आयु से ही <strong>निःशुल्क दरबार</strong> लगाकर बालाजी महाराज की कृपा से श्रद्धालुओं के जनकल्याण एवं धार्मिक मार्गदर्शन के लिए समर्पित हैं। उनका उद्देश्य श्रद्धालुओं को धर्म, भक्ति, सेवा, सदाचार और आध्यात्मिक मार्ग से जोड़ना तथा समाज में धार्मिक जागरूकता और सद्भावना को प्रोत्साहित करना है।</p>
+        </div>
+      </div>
+
+      <!-- शनिवार दरबार -->
+      <div class="darbar-box">
+        <h3>🔔 शनिवार का विशेष दरबार</h3>
+        <p>प्रत्येक <strong>शनिवार</strong> श्री डेरा धाम हनुमान मंदिर में विशेष दरबार लगता है। श्रद्धालु अपनी श्रद्धा और विश्वास के साथ बालाजी महाराज के चरणों में माथा टेककर सुख-शांति, कष्टों से मुक्ति और मनोकामनाओं की पूर्ति की प्रार्थना करते हैं।</p>
+        <p style="margin-top:14px;">ऐसी भक्तों की अटूट मान्यता है कि बालाजी महाराज के दरबार में सच्चे मन से माथा टेकने और प्रार्थना करने से उनकी मनोकामनाएं पूर्ण होती हैं तथा जीवन में सुख-शांति और कृपा प्राप्त होती है।</p>
+        <p style="margin-top:18px; color:#ffd788; font-size:1.1rem;"><strong>आइए, शनिवार को श्री डेरा धाम पधारें और श्री बालाजी महाराज का आशीर्वाद प्राप्त करें।</strong></p>
+      </div>
+
+      <!-- परंपराएं -->
+      <h3>दरबार एवं परंपराएं</h3>
+      <p>मंगलवार और शनिवार को विशेष रूप से श्रद्धालुओं की भीड़ उमड़ती है। भक्त परंपरागत रूप से नारियल और लिखित अर्जी (पर्ची) रंगीन कपड़े में बाँधकर अपनी मनोकामनाएं अर्पित करते हैं।</p>
+
+      <h3>प्रमुख धार्मिक पर्व एवं उत्सव</h3>
+      <div class="programs-list">
+        <div class="prog-item">🚩 हनुमान जयंती</div>
+        <div class="prog-item">🔱 महाशिवरात्रि</div>
+        <div class="prog-item">🌸 नवरात्रि</div>
+        <div class="prog-item">🏹 राम नवमी</div>
+        <div class="prog-item">🪔 दीपावली</div>
+        <div class="prog-item">🌕 अमावस्या एवं पूर्णिमा</div>
+      </div>
+
+      <div class="divider">✦ ॐ ✦</div>
+
+      <!-- उद्देश्य -->
+      <h2>मंदिर के प्रमुख उद्देश्य</h2>
+      <div class="objectives-grid">
+        <div class="obj-card"><p>🕉️ सनातन धर्म एवं हिंदू संस्कृति का प्रचार-प्रसार करना।</p></div>
+        <div class="obj-card"><p>🙏 भगवान श्री हनुमान जी एवं श्री बालाजी महाराज की भक्ति को जन-जन तक पहुंचाना।</p></div>
+        <div class="obj-card"><p>📿 सुंदरकांड, हनुमान चालीसा, सत्संग एवं यज्ञ-हवन के माध्यम से धार्मिक जागरूकता बढ़ाना।</p></div>
+        <div class="obj-card"><p>🐄 गौ माता की सेवा एवं संरक्षण के प्रति समाज को जागरूक करना।</p></div>
+        <div class="obj-card"><p>🤝 जरूरतमंद एवं असहाय लोगों की सेवा करना।</p></div>
+        <div class="obj-card"><p>💛 समाज में प्रेम, सद्भाव, भाईचारा और मानवता की भावना को बढ़ावा देना।</p></div>
+        <div class="obj-card"><p>🎓 सनातन धर्म की परंपराओं को आने वाली पीढ़ियों तक पहुंचाना।</p></div>
+        <div class="obj-card"><p>🏥 कन्या विवाह, अन्नपूर्णा रसोई, गुरुकुल एवं चिकित्सा सेवा की पहल।</p></div>
+      </div>
+
+      <!-- धार्मिक कार्यक्रम -->
+      <h3>मंदिर में आयोजित धार्मिक कार्यक्रम</h3>
+      <div class="programs-list">
+        <div class="prog-item">📖 श्री हनुमान चालीसा पाठ</div>
+        <div class="prog-item">📜 सुंदरकांड पाठ एवं कथा</div>
+        <div class="prog-item">🪔 श्री बालाजी महाराज की पूजा-अर्चना</div>
+        <div class="prog-item">🔥 यज्ञ एवं हवन</div>
+        <div class="prog-item">🎵 सत्संग एवं धर्म चर्चा</div>
+        <div class="prog-item">🌕 अमावस्या एवं पूर्णिमा अनुष्ठान</div>
+        <div class="prog-item">🎉 विशेष धार्मिक पर्व एवं उत्सव</div>
+        <div class="prog-item">🙏 श्रद्धालुओं हेतु धार्मिक मार्गदर्शन</div>
+      </div>
+
+      <!-- सामाजिक पहल -->
+      <div class="divider">✦ ॐ ✦</div>
+      <h2>सामाजिक पहल एवं सेवा कार्य</h2>
+      <div class="initiatives-grid">
+        <div class="init-card"><h4>💒 कन्या विवाह</h4><p>जरूरतमंद परिवारों की बेटियों के सामूहिक विवाह का आयोजन।</p></div>
+        <div class="init-card"><h4>🍽️ अन्नपूर्णा रसोई</h4><p>निर्धन एवं असहाय लोगों के लिए सामुदायिक भोजन सेवा।</p></div>
+        <div class="init-card"><h4>📚 गुरुकुल</h4><p>सनातन शिक्षा एवं संस्कारों के प्रचार-प्रसार की पहल।</p></div>
+        <div class="init-card"><h4>🐄 गौ संरक्षण</h4><p>गौ माता की सेवा, चारा एवं संरक्षण के प्रयास।</p></div>
+        <div class="init-card"><h4>🏥 चिकित्सा सेवा</h4><p>कैंसर अस्पताल एवं चिकित्सा अनुसंधान की योजना।</p></div>
+        <div class="init-card"><h4>🤲 जनकल्याण</h4><p>समाज के कमजोर वर्गों की सहायता एवं कल्याणकारी कार्य।</p></div>
+      </div>
+
+      <!-- संकल्प -->
+      <div class="sankalpam">
+        <p class="eyebrow">हमारा संकल्प</p>
+        <p>हमारा संकल्प है कि श्री डेरा धाम हनुमान मंदिर को भक्ति, सेवा, धर्म और सनातन संस्कृति के एक ऐसे पावन केंद्र के रूप में विकसित किया जाए, जहां प्रत्येक श्रद्धालु श्रद्धा के साथ आए और आध्यात्मिक शांति एवं सकारात्मक प्रेरणा प्राप्त करे।</p>
+        <p>हम सनातन धर्म की महान परंपराओं को आगे बढ़ाने, गौ माता की सेवा, मानव कल्याण और धार्मिक जागरूकता के लिए निरंतर प्रयासरत हैं।</p>
+        <p><strong>सेवा ही धर्म है, सेवा ही मानवता है।</strong></p>
+      </div>
+
+      <!-- Location -->
+      <div class="map-section">
+        <h3>📍 मंदिर का स्थान</h3>
+        <p><strong>डेरा धाम (न्यू मंदिर), डेरा ग्राम, नियर छतरपुर मेट्रो स्टेशन, छतरपुर, नई दिल्ली – 110074, भारत।</strong></p>
+        <p>निकटतम मेट्रो: छतरपुर मेट्रो स्टेशन (येलो लाइन)</p>
+        <iframe
+          class="map-embed"
+          src="https://maps.google.com/maps?q=Dera+Dham+Hanuman+Mandir+Chhatarpur+Delhi&output=embed"
+          allowfullscreen
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="श्री डेरा धाम हनुमान मंदिर का स्थान">
+        </iframe>
+        <br>
+        <a class="map-link-btn" href="https://maps.app.goo.gl/aTyaXTmn8DfiH6f36" target="_blank" rel="noopener">
+          🗺️ Google Maps पर देखें →
+        </a>
+      </div>
+
+      <div class="jai-text">
+        ॥ जय श्री राम ॥<br>
+        ॥ जय श्री बालाजी महाराज ॥<br>
+        ॥ जय श्री हनुमान ॥
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-main">
+      <a class="brand footer-brand" href="index.html"><span class="brand-mark">ॐ</span><span><b>DERA DHAM</b><em>श्री बालाजी धाम</em></span></a>
+      <p>आस्था, करुणा और सनातन संस्कृति के साथ आगे बढ़ने का एक विनम्र प्रयास।</p>
+      <div class="footer-links"><a href="about.html">परिचय</a><a href="events.html">कार्यक्रम</a><a href="seva.html">सेवा</a><a href="donation.html">दान करें</a><a href="contact.html">संपर्क</a></div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> Dera Dham. सर्वाधिकार सुरक्षित।</span></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
